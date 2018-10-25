@@ -30,6 +30,6 @@ Um den Microcontroller und die genutzten Bausteine zu benutzen, werden mehrere B
 |---|---|---|
 |ESP32 Bibliothekt|stellt Board-Konfigurationen für ESP32-Boards bereit|[Github Repo](https://github.com/espressif/arduino-esp32)|
 |ArduinoJSON | erstellen & lesen von JSON-Nachrichten| in Arduino IDE ladbar|
-|Adafruit BNO055 | 9-Achsen Sensor | in Arduino IDE ladbar|
+|Adafruit BNO055 | 9-Achsen Sensor | [Github Repo](https://github.com/adafruit/Adafruit_BNO055)|
 |Adafruit Sensoren | Hilfsbibliothek für Adafruit-Sensoren | [Github Repo](https://github.com/adafruit/Adafruit_Sensor)|
 |WebSockets | WebSocket-Verbindung | in Arduino IDE ladbar|
