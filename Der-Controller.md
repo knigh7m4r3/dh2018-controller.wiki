@@ -20,3 +20,16 @@ Diese ist nahezu identisch dem Orginal.
 Die Spannungsversorgung an den Pins VCC und GND des Controllers sind direkt mit denen des Gyroskops verbunden. 
 Zur Kommunikation wird das Protokoll [I2C](https://de.wikipedia.org/wiki/I%C2%B2C) verwendet. 
 Dazu werden die Pins SCA und SDL des Controllers mit denen des Gyroskops verbunden.
+
+## Software
+Die Software des Microcontrollers wurde mit der Arduino IDE in der Sprache C geschrieben.
+Um den Microcontroller und die genutzten Bausteine zu benutzen, werden mehrere Bibliotheken benötigt:
+ 
+ 
+|Bibliothek|Nutzen|Link|
+|---|---|---|
+|ESP32 Bibliothekt|stellt Board-Konfigurationen für ESP32-Boards bereit|[Github Repo](https://github.com/espressif/arduino-esp32)|
+|ArduinoJSON | erstellen & lesen von JSON-Nachrichten| in Arduino IDE ladbar|
+|Adafruit BNO055 | 9-Achsen Sensor | in Arduino IDE ladbar|
+|Adafruit Sensoren | Hilfsbibliothek für Adafruit-Sensoren | [Github Repo](https://github.com/adafruit/Adafruit_Sensor)|
+|WebSockets | WebSocket-Verbindung | in Arduino IDE ladbar|
