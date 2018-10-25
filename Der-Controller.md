@@ -13,4 +13,4 @@ Die unten gelistete Hardware wurde für den zweiten Prototypen eingesetzt. Das d
 
 ### Zusammenbau 
 Um den Controller möglichst einfach nachzubauen, wurde mit der Open-Source-Software [Fritzing](http://fritzing.org/home/) ein Steckplatine nachgebaut. Diese ist nahezu identisch dem Orginal.
-![Text?](https://github.com/knigh7m4r3/dh2018-controller/images/fritzing.png "Steckplatine des Controllers V0.2")
+![Text?](https://raw.githubusercontent.com/knigh7m4r3/dh2018-controller/master/images/fritzing.png "Steckplatine des Controllers")
