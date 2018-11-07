@@ -1,5 +1,5 @@
 # Steuerung von 3D-Modellen mittels Mikrocontroller und Gyroskop
-Willkommen zum Teilprojekt "Steuerung von 3D-Modell mittels ESP32-Controller" des Projekts "Digital Humanities 2018" der Hochschule Bremerhaven in Kooperation mit dem Deutschen Schifffahrtsmuseum.
+Willkommen zum Teilprojekt "Steuerung von 3D-Modell mittels ESP32-Controller" des Projekts "Digital Humanities 2018" des Studiengangs Informatik an der Hochschule Bremerhaven in Kooperation mit dem Deutschen Schifffahrtsmuseum.
 
 In diesem Repository ist der Quellecode zum Controller, zum NodeJS-Server und zur THREEJS-Webseite zur Darstellung der 3D-Modelle einzusehen. 
 
